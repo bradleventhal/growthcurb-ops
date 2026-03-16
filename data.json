@@ -1,0 +1,10 @@
+[
+  {"client":"Alpha Lan Medical Spa","siteStatus":"Live","monthlyRevenue":348,"supportTicketsOpen":1,"nextAction":"Publish March promo landing page","owner":"Steph","dueDate":"2026-03-18"},
+  {"client":"JB Pro Handyman","siteStatus":"QA","monthlyRevenue":278,"supportTicketsOpen":2,"nextAction":"Approve before/after gallery copy","owner":"Marino","dueDate":"2026-03-17"},
+  {"client":"ITS by Jay","siteStatus":"Building","monthlyRevenue":399,"supportTicketsOpen":0,"nextAction":"Finalize automation service section","owner":"Steph","dueDate":"2026-03-19"},
+  {"client":"Crafty Canuck Handyman","siteStatus":"Live","monthlyRevenue":249,"supportTicketsOpen":1,"nextAction":"Add spring offer banner","owner":"Wade","dueDate":"2026-03-20"},
+  {"client":"R. Lee Pennington, CPA, LLC","siteStatus":"Deployed","monthlyRevenue":429,"supportTicketsOpen":0,"nextAction":"Set up GA4 goals + monthly report baseline","owner":"Brady","dueDate":"2026-03-21"},
+  {"client":"Pro-Fi 20/20","siteStatus":"Building","monthlyRevenue":389,"supportTicketsOpen":3,"nextAction":"Collect client testimonials for trust section","owner":"Steph","dueDate":"2026-03-18"},
+  {"client":"Bey Mediterranean","siteStatus":"Live","monthlyRevenue":229,"supportTicketsOpen":1,"nextAction":"Update menu PDF and reservation CTA","owner":"Marino","dueDate":"2026-03-16"},
+  {"client":"Additional Home Solutions","siteStatus":"QA","monthlyRevenue":319,"supportTicketsOpen":2,"nextAction":"DNS cutover from broken domain","owner":"Brady","dueDate":"2026-03-17"}
+]

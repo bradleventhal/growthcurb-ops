@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GrowthCurb Internal Ops Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>GrowthCurb Internal Ops Dashboard</h1>
+    <p>Internal view: active clients, delivery status, revenue, support load, and next actions</p>
+  </header>
+
+  <section id="kpis" class="kpis"></section>
+
+  <section class="filters card">
+    <label>Status
+      <select id="statusFilter"><option value="">All</option></select>
+    </label>
+    <label>Search
+      <input id="searchFilter" placeholder="Client, owner, next action..." />
+    </label>
+  </section>
+
+  <section class="card">
+    <table>
+      <thead>
+        <tr>
+          <th>Client</th>
+          <th>Site Status</th>
+          <th>Monthly Revenue</th>
+          <th>Support Tickets Open</th>
+          <th>Next Action</th>
+          <th>Owner</th>
+          <th>Due</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
